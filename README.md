@@ -2,10 +2,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=E6EDF3&center=true&vCenter=true&width=600&lines=%3C+Bukhtawar+Ali+%2F%3E;Data+Analyst+%7C+Also+Builds+with+AI;SQL+%7C+Power+BI+%7C+Python;Azure+%7C+Fabric+%7C+GenAI)](https://git.io/typing-svg)
 
-**London, UK &nbsp;·&nbsp; SQL since the 90s, Power BI and Python today &nbsp;·&nbsp; Microsoft Certified (DP-900, AZ-900) &nbsp;·&nbsp; PL-300 in progress**
+**London, UK &nbsp;·&nbsp; SQL since the 90s, Power BI and Python today &nbsp;·&nbsp; Microsoft Certified (DP-900, AZ-900) &nbsp;·&nbsp; PL-300 exam booked (Jan 2027)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bukhtawar-ali-4441291a9)
-[![Email](https://img.shields.io/badge/📧_Email_Me-0078D4?style=for-the-badge)](mailto:contactbukhtawar.ali@gmail.com)
+[![Email](https://img.shields.io/badge/📧_Email_Me-0078D4?style=for-the-badge)](mailto:bukhtawarali@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BukhtawarAli110)
 
 
@@ -56,7 +56,7 @@
 ### Currently Learning
 
 ![MSc](https://img.shields.io/badge/MSc_Data_Analytics-City_St_George's-0C447C?style=flat-square&logo=university&logoColor=white)
-![PL-300](https://img.shields.io/badge/Microsoft_PL--300_Power_BI_Data_Analyst-exam_target_Dec_2026-633806?style=flat-square&logo=powerbi&logoColor=EF9F27)
+![PL-300](https://img.shields.io/badge/Microsoft_PL--300_Power_BI_Data_Analyst-exam_booked_Jan_2027-633806?style=flat-square&logo=powerbi&logoColor=EF9F27)
 
 
 ---
@@ -98,6 +98,10 @@ I started out as an Oracle and SQL developer in Pakistan, working on patient, le
 inventory systems. In the UK I kept a company's sales and inventory database running for
 nearly twenty years, alongside managing Lidl stores and later running a private hire business.
 So I've written the queries, and I've also been the manager who has to act on the report.
+
+**Data migration:** FoxPro to Oracle at GAMCA (six medical centres) and at Askari Leasing, finding and fixing duplicate and incomplete records, and MS Access to Oracle at Albion Highland.
+
+Since November 2026 I've been a **BI & Automation Consultant (contract)** at VantagePoint Analytics, cleaning and checking business data in SQL and Python and building Power BI and Excel reports.
 
 What I work with now:
 
@@ -151,7 +155,7 @@ back when you had to actually know your SQL.
 
 | Year | Certification |
 |------|--------------|
-| In preparation | **Microsoft PL-300 Power BI Data Analyst**, Microsoft *(exam target Dec 2026)* |
+| Exam booked | **Microsoft PL-300 Power BI Data Analyst**, Microsoft *(January 2027)* |
 | 2026 | **Azure Data Fundamentals DP-900: Microsoft Certified**, Microsoft |
 | 2026 | **Azure Fundamentals AZ-900: Microsoft Certified**, Microsoft |
 | 2026 | **NCFE Level 3 Certificate in Data Analytics**, Think Employment Bootcamp |
@@ -183,10 +187,10 @@ back when you had to actually know your SQL.
  │      Programming · DB systems · diploma students
  │
  ├─ DB Programmer / MIS Officer│ Askari Leasing Ltd., PK           │ Early career
- │      SQL · FoxPro · financial MIS · senior mgmt reporting
+ │      SQL · FoxPro to Oracle migration (ODBC) · financial MIS · reporting
  │
  ├─ Database Developer        │ GAMCA, Islamabad PK               │ Early career
- │      Oracle · PL-SQL · patient data · web-enabled reporting
+ │      Oracle · PL-SQL · FoxPro to Oracle migration (6 centres) · web reporting
  │
  ├─ Store Manager             │ Budgens UK, London                │ 2001–2005
  │      Team leadership · stock control · POS reporting
@@ -202,7 +206,9 @@ back when you had to actually know your SQL.
  │
  ├─ ⏸️  Career Break              │ Family caring responsibilities    │ Nov 2021–Jan 2026
  │
- └─ Retraining & Portfolio    │ MSc + Bootcamp + Power BI + Python│ Jan 2026–Now
+ ├─ Retraining & Portfolio    │ MSc + Bootcamp + Power BI + Python│ Jan 2026–Nov 2026
+ │
+ └─ BI & Automation Consultant│ VantagePoint Analytics (contract) │ Nov 2026–Now
         Actively seeking: Data Analyst · Data Engineer roles
 ```
 
@@ -242,7 +248,7 @@ University of the Punjab, Pakistan
 
 - MSc modules in Data Analytics at City St George's, University of London
 - Python for data work and automation (Pandas, NumPy)
-- Preparing for Microsoft PL-300 Power BI Data Analyst (exam target Dec 2026)
+- Preparing for Microsoft PL-300 Power BI Data Analyst (exam booked, January 2027)
 - Power BI portfolio: six end-to-end projects, plus Python tools built with AI assistance
 - Learning cloud data engineering with Azure and Microsoft Fabric
 
@@ -253,7 +259,7 @@ University of the Punjab, Pakistan
 I'm looking for **Data Analyst** and **Data Engineer** roles.
 If you're working on interesting data problems, especially in **healthcare, finance or retail**, I'd love to talk.
 
-📧 **contactbukhtawar.ali@gmail.com** | 📍 **London, UK**
+📧 **bukhtawarali@gmail.com** | 📍 **London, UK**
 
 ---
 
