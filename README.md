@@ -1,12 +1,12 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=E6EDF3&center=true&vCenter=true&width=600&lines=%3C+Bukhtawar+Ali+%2F%3E;Data+Analyst+%7C+Also+Builds+with+AI;SQL+%7C+Power+BI+%7C+Python;Azure+%7C+Fabric+%7C+GenAI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=E6EDF3&center=true&vCenter=true&width=600&lines=%3C+Bukhtawar+Ali+%2F%3E;Data+Analyst+%7C+Also+Builds+with+AI;SQL+%7C+Power+BI+%7C+Python;Azure+%7C+GenAI+%7C+Copilot)](https://git.io/typing-svg)
 
 **London, UK &nbsp;·&nbsp; SQL since the 90s, Power BI and Python today &nbsp;·&nbsp; Microsoft Certified (DP-900, AZ-900) &nbsp;·&nbsp; PL-300 exam booked (Jan 2027)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bukhtawar-ali-4441291a9)
 [![Email](https://img.shields.io/badge/📧_Email_Me-0078D4?style=for-the-badge)](mailto:bukhtawarali@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BukhtawarAli110)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://bukhtawarali110.github.io/)
 
 
 </div>
@@ -34,13 +34,11 @@
 
 ![Python](https://img.shields.io/badge/Python-0C447C?style=for-the-badge&logo=python&logoColor=85B7EB)
 ![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development_·_Claude_Code-3C3489?style=for-the-badge&logoColor=AFA9EC)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-085041?style=for-the-badge&logoColor=5DCAA5)
 ![Generative AI](https://img.shields.io/badge/GenAI_·_Copilot_·_Prompt_Design-3C3489?style=for-the-badge&logoColor=AFA9EC)
 ![Power BI](https://img.shields.io/badge/Power_BI-633806?style=for-the-badge&logo=powerbi&logoColor=EF9F27)
 ![SQL](https://img.shields.io/badge/SQL_·_PL/SQL-0C447C?style=for-the-badge&logo=postgresql&logoColor=85B7EB)
 ![ETL](https://img.shields.io/badge/ETL_Pipelines-085041?style=for-the-badge&logoColor=5DCAA5)
 ![Data Modelling](https://img.shields.io/badge/Data_Modelling-3C3489?style=for-the-badge&logoColor=AFA9EC)
-![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-3C3489?style=for-the-badge&logoColor=AFA9EC)
 ![Azure Data Fundamentals](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Data%20Fundamentals-blue?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-633806?style=for-the-badge&logo=microsoftexcel&logoColor=EF9F27)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-173404?style=for-the-badge&logo=googlesheets&logoColor=97C459)
@@ -105,7 +103,7 @@ Since November 2026 I've been a **BI & Automation Consultant (contract)** at Van
 
 What I work with now:
 
-- **Analytics**: SQL, Python (Pandas, NumPy), KPI and management reporting
+- **Analytics**: SQL, Python, KPI and management reporting
 - **BI & Visualisation**: Power BI (Power Query, data modelling, DAX), Excel
 - **Data Engineering**: relational database design, ETL, data cleansing and validation
 
@@ -141,7 +139,6 @@ back when you had to actually know your SQL.
 ### Data Engineering
 ![ETL](https://img.shields.io/badge/ETL_Design-6DB33F?style=flat-square&logoColor=white)
 ![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-0052CC?style=flat-square&logoColor=white)
-![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-FF6F00?style=flat-square&logoColor=white)
 ![Data Modelling](https://img.shields.io/badge/Data_Modelling-8A2BE2?style=flat-square&logoColor=white)
 ![Azure Data Fundamentals](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Data%20Fundamentals-blue?style=flat-square&logo=microsoft-azure&logoColor=white)
 
@@ -159,7 +156,9 @@ back when you had to actually know your SQL.
 | 2026 | **Azure Data Fundamentals DP-900: Microsoft Certified**, Microsoft |
 | 2026 | **Azure Fundamentals AZ-900: Microsoft Certified**, Microsoft |
 | 2026 | **NCFE Level 3 Certificate in Data Analytics**, Think Employment Bootcamp |
-| 2026 | **AI-Powered Analytics with Power BI** (DAX, Fabric, Copilot), EduHubSpot |
+| 2026 | **AI-Powered Analytics with Power BI** (Copilot), EduHubSpot |
+| 2026 | **Applied AI for Business**, EduHubSpot *(30-hour no-code programme; coursework completed, capstone in progress, certificate to follow)* |
+| 2026 | **Microsoft Fabric Analyst in a Day**, Koenig Solutions *(one-day course, attended)* |
 | 2026 | **Power BI: Data Analytics & Data Preparation**, Coursera |
 | 2026 | **GenAI Bootcamp for Students**, Outskill *(7-day live programme, practical workbooks, final assessment)* |
 | 2026 | **Generative AI Mastermind**, Outskill *(2-day live workshop: AI foundations, workflow automation)* |
@@ -202,7 +201,7 @@ back when you had to actually know your SQL.
  │      Teams of up to 40-45 · POS, inventory & shrinkage data · KPI reports
  │
  ├─ Founder, Co-Owner & Manager│ Pink Apple Cars, London UK        │ Feb 2016–Oct 2021
- │      Private hire · £300k+ revenue · up to 50 drivers · Google Ads · GDPR · TfL
+ │      Private hire · £300k+ revenue · up to 50 drivers · Google Ads & Analytics · GDPR · TfL
  │
  ├─ ⏸️  Career Break              │ Family caring responsibilities    │ Nov 2021–Jan 2026
  │
@@ -236,8 +235,8 @@ University of the Punjab, Pakistan
 | Sector | What I did |
 |--------|-----------|
 | Healthcare | Patient DBs, clinical reporting, sensitive data governance |
-| Retail | Lidl KPIs, stock analytics, sales forecasting |
-| Private Hire / Transport | Founder of Pink Apple Cars: booking & demand analysis, Google Ads spend, UK GDPR, TfL compliance |
+| Retail | Lidl KPI reporting, stock, POS and shrinkage analysis |
+| Private Hire / Transport | Founder of Pink Apple Cars: booking & demand analysis, Google Ads up to £10,000 a month, judged with Google Analytics, UK GDPR, TfL compliance |
 | Financial Services | Management reporting (MI), leasing systems, reports for senior management |
 | Consulting | Long-term client DB & systems work, ETL, dashboards |
 | Education | Teaching programming and database systems |
@@ -247,10 +246,10 @@ University of the Punjab, Pakistan
 ## Currently Working On
 
 - MSc modules in Data Analytics at City St George's, University of London
-- Python for data work and automation (Pandas, NumPy)
+- Python for data work and automation
 - Preparing for Microsoft PL-300 Power BI Data Analyst (exam booked, January 2027)
 - Power BI portfolio: six end-to-end projects, plus Python tools built with AI assistance
-- Learning cloud data engineering with Azure and Microsoft Fabric
+- Learning cloud data engineering with Azure
 
 ---
 
